@@ -15,8 +15,8 @@ Note: sunnah.com's Muslim in-book numbering ends at about 7371 entries, while th
 | file | contents |
 |---|---|
 | `bukhari.toon` | `sunnah,ours` - complete (7589 entries = 7563 numbers + 26 lettered alternates). |
-| `muslim.toon` | `sunnah,ours,confidence` - 7223 entries, each validated by text against sunnah.com's own page for that number. `exact` = taken from the printed-edition number embedded in the upstream source; `inferred` = aligned from sunnah.com's ordered page text. |
-| `muslim_unresolved.toon` | the 340 Muslim entries with no reliable label, with the nearest mapped labels around them. |
+| `muslim.toon` | `sunnah,ours,confidence` - 7232 entries, each validated by text against sunnah.com's own page for that number. `exact` = taken from the printed-edition number embedded in the upstream source; `inferred` = aligned from sunnah.com's ordered page text. |
+| `muslim_unresolved.toon` | the 331 Muslim entries with no reliable label, with the nearest mapped labels around them. |
 | `muslim_unnumbered.toon` | the 84 Introduction entries that have **no hadith number on sunnah.com** (prose blocks), so there is nothing to map them to. |
 
 ## Usage

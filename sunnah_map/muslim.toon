@@ -1,4 +1,12 @@
-map[7215]{sunnah,ours,confidence}:
+map[7223]{sunnah,ours,confidence}:
+"1","2","inferred"
+"2","3","inferred"
+"3","4","inferred"
+"4a","5","inferred"
+"4b","6","inferred"
+"5","7","inferred"
+"6","8","inferred"
+"7","16","inferred"
 "8b","94","exact"
 "8c","95","exact"
 "8d","96","exact"

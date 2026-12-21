@@ -35,3 +35,37 @@ python3 sunnah_map/resolve.py --ours muslim 689 # -> 298a
 - the Sunnah Source API (sunnahsource.org) also exposes Muslim with a/b labels (7459 entries);
   its sequence is ordered by label and merges some parts, so it only contributed a few extra rows.
 - sunnah.com's own listings are not fully consistent (missing entries, cross-references to other books, labels that skip letters such as `594a,594b,594c,594e`), which is why some entries remain unresolved.
+
+## Lookup snippet
+
+`resolve.py` is kept out of git by the repo's `*.py` ignore rule, so here is the logic inline:
+
+```python
+import csv, io, re
+
+def read_toon(path):
+    txt = open(path, encoding="utf-8").read()
+    m = re.match(r"^[a-zA-Z_]+\[\d+\]\{([^}]*)\}:\n", txt)
+    cols = m.group(1).split(",")
+    return [dict(zip(cols, r)) for r in csv.reader(io.StringIO(txt[m.end():]), quotechar='"', doublequote=True) if r]
+
+MAP = {r["sunnah"]: r["ours"] for r in read_toon("muslim.toon") if r.get("ours")}
+
+def resolve(ref):                      # ref like "298a" or "muslim:298a"
+    num = ref.split(":")[-1]
+    if num in MAP:
+        return MAP[num]
+    # not mapped: fall back to the neighbours
+    target = (int(re.match(r"\d+", num).group()), ord(num[-1]) - 96 if num[-1].isalpha() else 1)
+    def pos(l):
+        m = re.match(r"(\d+)([a-z]?)$", l)
+        return (int(m.group(1)), ord(m.group(2)) - 96 if m.group(2) else 1)
+    entries = sorted((pos(l), n, l) for l, n in MAP.items())
+    prev = [e for e in entries if e[0] < target]
+    nxt = [e for e in entries if e[0] > target]
+    if prev and nxt and int(nxt[0][1]) - int(prev[-1][1]) == 2:
+        return str(int(prev[-1][1]) + 1)      # exactly one row in between
+    return None                              # show nearest match instead
+```
+
+`python3 sunnah_map/resolve.py muslim:450` prints the neighbours and infers our 1007, because exactly one row sits between `449` (our 1006) and `450b` (our 1008).

@@ -2,7 +2,7 @@
 
 > In the name of God, who has guided me to do this work
 
-The most comprehensive multilingual Hadith database on the internet. **61 books, 346,213 hadiths, 16 languages** — all in unified, CDN-optimized `.toon` format.
+The most comprehensive multilingual Hadith database on the internet. **61 books, 346,212 hadiths, 16 languages** — all in unified, CDN-optimized `.toon` format.
 
 
 **Built from:** [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api) · [al-hadees.com](https://al-hadees.com) · [sunnah.com](https://sunnah.com) · [hadith-json](https://github.com/AhmedBaset/hadith-json)
@@ -14,7 +14,7 @@ The most comprehensive multilingual Hadith database on the internet. **61 books,
 | Metric | Value |
 |--------|-------|
 | **Books** | 61 |
-| **Total Hadiths** | 346,213 |
+| **Total Hadiths** | 346,212 |
 | **Languages** | Arabic, Bengali, Bosnian, German, English, Spanish, French, Hindi, Indonesian, Roman Urdu, Russian, Swahili, Tamil, Telugu, Turkish, Urdu |
 | **Collections** | 45 unified books |
 | **Database Files** | 18,226 `.toon` files |

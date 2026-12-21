@@ -1,4 +1,4 @@
-map[7354]{sunnah,ours,confidence}:
+map[7357]{sunnah,ours,confidence}:
 "1","2","inferred"
 "ir1","1","inferred"
 "2","3","inferred"
@@ -323,6 +323,7 @@ map[7354]{sunnah,ours,confidence}:
 "152","385","exact"
 "153","386","exact"
 "154a","387","inferred"
+"154b","388","exact"
 "154b","3499","inferred"
 "155a","389","inferred"
 "155b","390","exact"
@@ -2188,6 +2189,7 @@ map[7354]{sunnah,ours,confidence}:
 "945b","2190","exact"
 "945c","2191","exact"
 "945d","2192","exact"
+"945e","2193","exact"
 "945f","2194","exact"
 "945g","2195","exact"
 "946a","2196","inferred"
@@ -5038,6 +5040,7 @@ map[7354]{sunnah,ours,confidence}:
 "1975a","5110","inferred"
 "1975b","5111","exact"
 "1975c","5112","inferred"
+"1976","5113","inferred"
 "1976","5116","exact"
 "1977a","5114","inferred"
 "1977b","5115","inferred"

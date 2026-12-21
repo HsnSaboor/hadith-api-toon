@@ -15,8 +15,8 @@ Note: sunnah.com's Muslim in-book numbering ends at about 7371 entries, while th
 | file | contents |
 |---|---|
 | `bukhari.toon` | `sunnah,ours` - complete (7589 entries = 7563 numbers + 26 lettered alternates). |
-| `muslim.toon` | `sunnah,ours,confidence` - 7354 entries, each validated by text against sunnah.com's own page for that number. `exact` = taken from the printed-edition number embedded in the upstream source; `inferred` = aligned from sunnah.com's ordered page text. |
-| `muslim_unresolved.toon` | the 209 Muslim entries with no reliable label, with the nearest mapped labels around them. |
+| `muslim.toon` | `sunnah,ours,confidence` - 7357 entries, each validated by text against sunnah.com's own page for that number. `exact` = taken from the printed-edition number embedded in the upstream source; `inferred` = aligned from sunnah.com's ordered page text. |
+| `muslim_unresolved.toon` | the 206 Muslim entries with no reliable label, with the nearest mapped labels around them. |
 
 ## Usage
 
@@ -32,4 +32,6 @@ python3 sunnah_map/resolve.py --ours muslim 689 # -> 298a
 - Muslim: sunnah.com's book ranges and the anchors `222a`=532, `298a`=689, `298b`=690, `3033a`=7562, `3033b`=7563 were checked against the live site. The rest comes from the edition numbers in `scripts/cache/eng-muslim.min.json`, aligned against the per-book hadith listings pulled from sunnah.com (`/muslim/1..56`, `/muslim/introduction`).
 - hadithunlocked.com's JSON export carries sunnah.com's label sequence; aligning it against our rows
   resolves most of the map, but its Introduction section is incomplete, so a few early entries stay unmapped.
+- the Sunnah Source API (sunnahsource.org) also exposes Muslim with a/b labels (7459 entries);
+  its sequence is ordered by label and merges some parts, so it only contributed a few extra rows.
 - sunnah.com's own listings are not fully consistent (missing entries, cross-references to other books, labels that skip letters such as `594a,594b,594c,594e`), which is why some entries remain unresolved.

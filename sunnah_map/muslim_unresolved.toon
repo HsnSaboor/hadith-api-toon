@@ -1,4 +1,4 @@
-unresolved[209]{ours,nearest_sunnah_before,nearest_sunnah_after}:
+unresolved[206]{ours,nearest_sunnah_before,nearest_sunnah_after}:
 "6","4","5"
 "7","4","5"
 "8","4","5"
@@ -88,7 +88,6 @@ unresolved[209]{ours,nearest_sunnah_before,nearest_sunnah_after}:
 "208","57f","57g"
 "249","83","84a"
 "384","151b","152"
-"388","154a","155a"
 "638","275","276a"
 "794","355b","356a"
 "853","387","388a"
@@ -107,7 +106,6 @@ unresolved[209]{ours,nearest_sunnah_before,nearest_sunnah_after}:
 "2058","884d","891a"
 "2094","901e","902b"
 "2101","904a","904c"
-"2193","945d","945f"
 "2226","961a","962a"
 "2244","969a","970a"
 "2294","987d","987e"
@@ -143,7 +141,6 @@ unresolved[209]{ours,nearest_sunnah_before,nearest_sunnah_after}:
 "4781","1845b","1846a"
 "4820","1859a","1859c"
 "4906","1896b","1896d"
-"5113","1975c","1977a"
 "5384","2064d","2065a"
 "5392","2066d","2066e"
 "5520","2106f","2107b"
